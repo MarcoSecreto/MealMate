@@ -1,4 +1,5 @@
-﻿using System;
+﻿
+using System;
 
 namespace FINALS_PROJECT_OOP.Services
 {
@@ -7,15 +8,20 @@ namespace FINALS_PROJECT_OOP.Services
     {
         private const int Width = 50;
 
-        // Clear the screen and show the main heading
+        // Clear the screen and show the MealMate heading
         public static void ShowHeader(string title)
         {
             Console.Clear();
 
             Console.ForegroundColor = ConsoleColor.Cyan;
+
             Console.WriteLine(new string('=', Width));
+            Console.WriteLine("                 MEALMATE");
+            Console.WriteLine("       CAMPUS FOOD ORDERING SYSTEM");
+            Console.WriteLine(new string('-', Width));
             Console.WriteLine("  " + title.ToUpper());
             Console.WriteLine(new string('=', Width));
+
             Console.ResetColor();
             Console.WriteLine();
         }
@@ -34,22 +40,25 @@ namespace FINALS_PROJECT_OOP.Services
             Console.WriteLine(new string('-', Width));
         }
 
-        // The word in brackets keeps the meaning clear without color
+        // Display success messages in green
         public static void ShowSuccess(string message)
         {
             ShowMessage("[SUCCESS] " + message, ConsoleColor.Green);
         }
 
+        // Display warning messages in yellow
         public static void ShowWarning(string message)
         {
             ShowMessage("[WARNING] " + message, ConsoleColor.Yellow);
         }
 
+        // Display error messages in red
         public static void ShowError(string message)
         {
             ShowMessage("[ERROR] " + message, ConsoleColor.Red);
         }
 
+        // Display a message using the specified color
         private static void ShowMessage(string message, ConsoleColor color)
         {
             Console.ForegroundColor = color;
