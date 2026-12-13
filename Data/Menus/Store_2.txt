@@ -1,0 +1,3 @@
+201|Cheeseburger|Beef patty with cheese|85|18|true
+202|Regular Burger|Classic beef burger|65|15|true
+203|French Fries|Crispy potato fries|40|25|true

@@ -1,0 +1,30 @@
+﻿1|2|Your order #1001 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-10T13:38:43.4396432+08:00|OrderPlaced|Order
+2|2|Your order #1002 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-10T13:45:49.1315127+08:00|OrderPlaced|Order
+3|2|Your order #1003 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-10T13:47:14.8472326+08:00|OrderPlaced|Order
+4|2|Your order #1002 has been accepted by the Concessionaire.|false|2026-12-10T13:58:53.4511433+08:00|OrderAccepted|Order
+5|2|Your order #1002 is ready for pickup. Please collect it before 01:30 AM.|false|2026-12-13T01:20:58.8777046+08:00|OrderReady|Order
+6|2|Payment for order #1002 has been verified successfully.|false|2026-12-13T01:26:01.7520857+08:00|PaymentVerified|Payment
+7|2|Your order #1004 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T01:36:49.2308720+08:00|OrderPlaced|Order
+8|2|Your order #1004 has been accepted by the Concessionaire.|false|2026-12-13T01:39:05.7396776+08:00|OrderAccepted|Order
+9|2|Payment for order #1004 has been verified successfully.|false|2026-12-13T01:40:14.1088429+08:00|PaymentVerified|Payment
+10|2|Your order #1005 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T01:45:57.9217290+08:00|OrderPlaced|Order
+11|2|Your order #1004 is ready for pickup. Please collect it before 01:57 AM.|false|2026-12-13T01:47:30.6084279+08:00|OrderReady|Order
+12|2|Your order #1006 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T01:51:07.1135604+08:00|OrderPlaced|Order
+13|2|Your order #1006 has been accepted by the Concessionaire.|false|2026-12-13T01:56:39.3744106+08:00|OrderAccepted|Order
+14|2|Your order #1006 is ready for pickup. Please collect it before 02:06 AM.|false|2026-12-13T01:56:49.5420923+08:00|OrderReady|Order
+15|2|Payment for order #1006 could not be verified. Please contact the Concessionaire.|false|2026-12-13T01:57:30.3438678+08:00|PaymentRejected|Payment
+16|2|Your order #1007 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T16:54:48.5662473+08:00|OrderPlaced|Order
+17|2|Your order #1006 has passed its pickup deadline and is now marked as Unclaimed.|false|2026-12-13T16:56:05.1232098+08:00|PickupExpired|Order
+18|2|Your order #1007 has been rejected by the Concessionaire.|false|2026-12-13T16:56:09.4830952+08:00|OrderRejected|Order
+19|7|Your order #1008 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T17:26:04.4287777+08:00|OrderPlaced|Order
+20|2|Your order #1009 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T17:26:22.2790754+08:00|OrderPlaced|Order
+21|2|Your order #1009 has been rejected by the Concessionaire.|false|2026-12-13T17:27:15.3055968+08:00|OrderRejected|Order
+22|7|Your order #1008 has been accepted by the Concessionaire.|false|2026-12-13T17:27:22.5541372+08:00|OrderAccepted|Order
+23|7|Your order #1008 is ready for pickup. Please collect it before 05:53 PM.|false|2026-12-13T17:43:38.4273586+08:00|OrderReady|Order
+24|7|Your order #1008 has passed its pickup deadline and is now marked as Unclaimed.|false|2026-12-13T17:56:50.5115954+08:00|PickupExpired|Order
+25|2|Your order #1010 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T21:41:57.5139380+08:00|OrderPlaced|Order
+26|2|Your order #1010 has been accepted by the Concessionaire.|false|2026-12-13T21:42:21.5897371+08:00|OrderAccepted|Order
+27|2|Your order #1010 is ready for pickup. Please collect it before 09:52 PM.|false|2026-12-13T21:42:38.0612004+08:00|OrderReady|Order
+28|2|Payment for order #1010 has been verified successfully.|false|2026-12-13T21:43:33.1838021+08:00|PaymentVerified|Payment
+29|7|Your order #1011 has been submitted and is waiting for the Concessionaire's response.|false|2026-12-13T22:16:53.7997731+08:00|OrderPlaced|Order
+30|7|Your order #1011 has been canceled.|false|2026-12-13T22:18:22.2550738+08:00|OrderCanceled|Order

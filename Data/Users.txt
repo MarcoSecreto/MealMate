@@ -1,0 +1,5 @@
+1|admin|O2Esdae1BIpDX7bsgeUv+S1teVqLWpwXBw9qY8l6U7I=|System|Admin|admin@school.edu|Admin|Active
+2|student01|OgFexprgtByj+FEyc7JwLYqXopOQBcg2mFRsX8uZMZI=|Juan|Dela Cruz|juan@school.edu|Student|Active
+3|faculty01|ywb7DIgSA1oBMBJHkceSX0ldhlY9E8eDj7DetmBxq70=|Maria|Santos|maria@school.edu|Faculty|Active
+4|concessionaire01|3+aMO+VLXP+hmTswg8zPdPdq9DaiXyzFRiD1ofeeUQE=|Pedro|Reyes|pedro@school.edu|Concessionaire|Active
+7|Marfy|gfdlrKyPI8PibCYf5aOR+coUyFjmEsAVp3YakFy1nE4=|Marco|Secreto|25-0056c@sgen.edu.ph|Student|Active

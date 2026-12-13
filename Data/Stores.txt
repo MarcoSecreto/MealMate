@@ -1,0 +1,6 @@
+﻿1|Chicken House|Open
+2|Burger Station|Open
+3|Noodle Corner|Open
+4|Rice Meals|Open
+5|Snack Shack|Open
+6|Potato Frenzy|Open

@@ -1,0 +1,2 @@
+501|Siomai|Four pieces of siomai|35|29|true
+502|Turon|Banana spring roll|20|25|true

@@ -1,0 +1,2 @@
+﻿601|Cheese Potato Fries|Fries with cheese powder|55.00|20|true
+602|Sour Cream Fries|Fries with sour cream powder|55.00|20|true

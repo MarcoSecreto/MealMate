@@ -1,0 +1,2 @@
+301|Pancit Canton|Stir-fried noodles|50|19|true
+302|Chicken Mami|Chicken noodle soup|65|15|true

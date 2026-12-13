@@ -1,0 +1,3 @@
+101|Fried Chicken Meal|Fried chicken with rice|75|10|true
+102|Chicken Burger|Chicken burger with fries|65|12|true
+103|Chicken Nuggets|Six pieces of chicken nuggets|55|0|true

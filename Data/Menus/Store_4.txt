@@ -1,0 +1,2 @@
+﻿401|Pork Sisig Rice|Pork sisig with rice|90.00|15|true
+402|Tocilog|Tocino with rice and egg|80.00|20|true
